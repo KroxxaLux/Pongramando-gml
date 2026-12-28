@@ -1,0 +1,10 @@
+global.doisjogadores = 0
+global.veloc = 5
+global.start = 0
+global.meuspontos = 0
+global.seuspontos = 0
+global.bola_y = 0
+global.maxpontos = 2
+global.musicpart = 0
+global.musicid = noone
+global.playable = 0

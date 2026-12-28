@@ -1,0 +1,5 @@
+audio_pause_sound(snd_boingORButtonHighLight)
+show_debug_message("3...")
+show_debug_message("2...")
+show_debug_message("1...")
+show_message("Para jogar, saiba do seguinte: \nPara se mover com a chave 1 (raquete 1), use as teclas W e S; \nPara se mover com a chave 2 (raquete 2) APÓS ativar o modo de dois jogadores, use as setas para cima e para baixo; \nApós pressionar o botão de 1 jogador, ele ativará o modo de dois jogadores, e caso aperte novamente, ele voltará ao modo de 1 jogador; \nVocê precisará ganhar 2 pontos para ganhar; \nComo jogar:\nVocê tem que fazer a bola do verdadeiro (com símbolo 1) ir no else (lado) oposto do seu if (separações do meio) usando sua chave (algo como uma raquete). Você deve EVITAR que a bola do verdadeiro vá ao seu lado, pois isso fará o adversário ganhar um ponto. \nPara botar em tela cheia, aperte F4")

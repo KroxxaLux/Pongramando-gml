@@ -1,0 +1,32 @@
+Game made by KroxxaLux because of NoNeClass
+Made using GameMaker
+All Sprites were made by me.
+
+Credits:
+
+Wacks8 Palette by faceremover
+Link: https://lospec.com/palette-list/wacks8
+
+Game Over Trumpet SFX by 0new4y
+Link: https://opengameart.org/content/game-over-trumpet-sfx
+License: CC0
+
+Crouch jumping in your walls by Fupi
+Link: https://opengameart.org/content/crouch-jumping-in-your-walls
+License: CC0
+
+Win Jingle by Fupi
+Link: https://opengameart.org/content/win-jingle
+License: CC0
+
+8bit Menu Select by Fupi
+Link: https://opengameart.org/content/8bit-menu-select
+License: CC0
+
+8bit Menu Highlight by Fupi
+Link: https://opengameart.org/content/8bit-menu-highlight
+License: CC0
+
+Determination font by Lucca Cedro
+Link: https://www.dafont.com/determination.font
+License: Free for personal use and non-comercial
